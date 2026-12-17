@@ -1,3 +1,9 @@
+<a href="https://fullstacc.fun"><img src="https://fullstacc.fun/hero.svg" alt="FullStacc Radio — Night Shift 24/7. Listen live." width="100%"></a>
+
+▶ **[Listen live — FullStacc Radio 24/7](https://fullstacc.fun)** · [Embed the player](https://fullstacc.fun/embed) · [Stream URL](https://fullstacc.fun/stream)
+
+---
+
 # Wum.bo
 
 Wum.bo is a set of Solana programs and a chrome extension to bring creator coins to major social networks. You can read the litepaper [here](https://drive.google.com/file/d/1srRh0IYYhDQptPEs9DzxhKEZy19yuI-4/view?usp=sharing)
